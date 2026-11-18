@@ -1,0 +1,1 @@
+OUTPOST ZERO (`zombi-servivior`) · Single Code Writer (`PM → Designer → Developer → QA`) · [Project Board #1](https://github.com/users/Reve1988/projects/1) · [Milestones](https://github.com/Reve1988/zombi-servivior/milestones)
