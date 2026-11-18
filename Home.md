@@ -30,6 +30,5 @@
 | 단계 | 해당 이슈 | 현재 담당 | 비고 |
 | :--- | :--- | :---: | :--- |
 | **`✅ Done (develop 반영)`** | `#33`, `#34`, `#35`, `#36`, `#37`, `#43`, `#46` (Sprint 5 완료) | Owner (릴리스 대기) | PM & Design `Gate 4` Pass |
-| **`🛠️ Gate 3: Dev Ready`** | `#49` (게이트 고정 가중치 `2.0` & `22×22` 유도 반경 `80`) | Developer | 디자인 불필요 · 즉시 개발 착수 가능 |
-| **`🎨 Gate 2: Design`** | `#51` (전력·숙소 4단 + 야간 풍력), `#52` (게이트·함정·정비 베이 3단) | **Owner (시안 컨펌 대기)** | 신규 조형 16종 시안 납품 완료 (`phase2-tier-evolution.html`) |
+| **`🛠️ Gate 3: Dev Ready`** | `#49` (1순위) · `#51` (2순위) · `#52` (3순위) (Sprint 6) | **Developer** | `Gate 2` 8종 28슬롯 시안 확정 완료 · 순차 구현 착수 가능 |
 | **`⏸️ Hold (Post-v0.4.0)`** | `#50` (`js/renderer.js` · `js/game.js` 4+4 모듈 분할) | Developer (`v0.5.0`) | [마일스톤 `#4` (`v0.5.0`)](https://github.com/Reve1988/zombi-servivior/milestone/4) 직후 단독 진행 |
